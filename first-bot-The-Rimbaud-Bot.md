@@ -1,1 +1,41 @@
-put text
+I remember when I was in primary school we had to learn about Rimbaud and his poem 'Voyelle' (vowel).
+
+Vowels
+
+A black, E white, I red, U green, O blue: vowels,
+I shall tell, one day, of your mysterious origins:
+A, black velvety jacket of brilliant flies
+which buzz around cruel smells,
+
+Gulfs of shadow; E, whiteness of vapours and of tents,
+lances of proud glaciers, white kings, shivers of cow-parsley;
+I, purples, spat blood, smile of beautiful lips
+in anger or in the raptures of penitence;
+
+U, waves, divine shudderings of viridian seas,
+the peace of pastures dotted with animals, the peace of the furrows
+which alchemy prints on broad studious foreheads;
+
+O, sublime Trumpet full of strange piercing sounds,
+silences crossed by [Worlds and by Angels]:
+–O the Omega! the violet ray of [His] Eyes!
+
+Rimbaud 
+
+In it he talk about the different color the vowel has he saw them : A = black, E = white, I = red, U = green, O = blue. 
+
+I wanted to play on this concept and created the Rimbot who takes tweets and traduce them in his palette. With it you loose the integrity of the text to the color that guide your eyes. The dots become the rythme of this visual poetry.
+
+https://colab.research.google.com/drive/1aCR3SgJF8lj_Cdc3R-okNZCOV0Ilmx1n?usp=sharing
+
+### Here are some of the result of the bot : 
+
+#p🔵⚪t #p🔵⚪tryd⚫y #p🔵⚪try #p🔵⚪tryl🔵v⚪rs #P🔵⚪tsTw🔴tt⚪r #p🔵⚪m #…
+RT @aespresso_SM: Apparently Karina (Yoo Jimin) submitted a poem about how much she hates tests and exams to her school in 5th grade. They…
+RT @⚫⚪spr⚪ss🔵_SM: App⚫r⚪ntly K⚫r🔴n⚫ (Y🔵🔵 J🔴m🔴n) s🟢bm🔴tt⚪d ⚫ p🔵⚪m ⚫b🔵🟢t h🔵w m🟢ch sh⚪ h⚫t⚪s t⚪sts ⚫nd ⚪x⚫ms t🔵 h⚪r sch🔵🔵l 🔴n 5th gr⚫d⚪. Th⚪y…
+RT @Love_bug1016: she just wants to be your favorite poem
+RT @L🔵v⚪_b🟢g1016: sh⚪ j🟢st w⚫nts t🔵 b⚪ y🔵🟢r f⚫v🔵r🔴t⚪ p🔵⚪m
+RT @cosmicveils: kaeya's poem out here like https://t.co/0JIjgU5I4z
+RT @c🔵sm🔴cv⚪🔴ls: k⚫⚪y⚫'s p🔵⚪m 🔵🟢t h⚪r⚪ l🔴k⚪ https://t.c🔵/0JIjgU5I4z
+@f_ai_n But what kaeya said in his poem didnt actually mean "ily" tho 🤔 it's "i triumph over you" https://t.co/65EPcWxcEm
+@f_⚫🔴_n B🟢t wh⚫t k⚫⚪y⚫ s⚫🔴d 🔴n h🔴s p🔵⚪m d🔴dnt ⚫ct🟢⚫lly m⚪⚫n "🔴ly" th🔵 🤔 🔴t's "🔴 tr🔴🟢mph 🔵v⚪r y🔵🟢" https://t.c🔵/65EPcWxcEm
