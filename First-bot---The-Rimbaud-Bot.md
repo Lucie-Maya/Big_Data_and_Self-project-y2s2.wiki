@@ -22,7 +22,7 @@ silences crossed by [Worlds and by Angels]:
 
 Rimbaud 
 
-In it he talk about the different color the vowel has he saw them : A = black, E = white, I = red, U = green, O = blue. 
+In it he talk about the different color and identity the vowels has he saw them : A = black, E = white, I = red, U = green, O = blue. 
 
 I wanted to play on this concept and created the Rimbot who takes tweets and traduce them in his palette. With it you loose the integrity of the text to the color that guide your eyes. The dots become the rythme of this visual poetry.
 
