@@ -3,7 +3,7 @@
 * [First Bot - Rimbot](https://github.com/Lucie-Maya/Big_Data_and_Self-project-y2s2/wiki/First-bot---The-Rimbaud-Bot)
 
 # Finding an idea :
-*[research and inspiration](https://github.com/Lucie-Maya/Big_Data_and_Self-project-y2s2/wiki/research-and-inspiration)
+* [research and inspiration](https://github.com/Lucie-Maya/Big_Data_and_Self-project-y2s2/wiki/research-and-inspiration)
 
 * [project ideas](https://github.com/Lucie-Maya/Big_Data_and_Self-project-y2s2/wiki/Project-idea)
 
