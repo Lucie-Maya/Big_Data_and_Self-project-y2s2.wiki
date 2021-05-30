@@ -3,4 +3,4 @@ It also doesn't work if using a proxy.
 
 **24/05/2021** - I am still looking for a statistic API and a study API.
 
-**25/05/2021** - I have removed the statistic and study command and I am going to focus on the other command and make the bot more sympathetic. I have added a Gif API to put some images in the artwork and the movie command. 
+**25/05/2021** - I have removed the statistic and study command and I am going to focus on the other command and make the bot more sympathetic. I have added a Gif API to put some images in the artwork and the movie command. I also added the emoji library to make the text more colorfull.
