@@ -7,7 +7,6 @@
 
 * [project ideas](https://github.com/Lucie-Maya/Big_Data_and_Self-project-y2s2/wiki/Project-idea)
 
-* [formative assessment - detail of the project](https://github.com/Lucie-Maya/Big_Data_and_Self-project-y2s2/wiki/Formative-assignement)
 
 # Developping the idea :
 
