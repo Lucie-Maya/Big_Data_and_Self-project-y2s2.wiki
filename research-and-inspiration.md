@@ -8,19 +8,19 @@ Here are some bots that have been using/ Interested in :
 
  * Other bot such as the 'dank memer' bot place a bigger importance in the different games you can play with it. It doesn't have a big personnality but the different action offered by it makes you interact with it more frequently. 
 
-Although when creating Al, I wanted it to be able to answer the user question, I also wanted it to have a personnality. I have tried to give him an old librarian voice. I have found that when you interact with a technology, the given personnality is usually bland. 
+Although when creating Al, I wanted it to be able to answer the user question, I also wanted it to have a personnality. I have tried to give him an old librarian voice. I have found that when you interact with a technology, the given personnality is usually bland and utilitarian. 
 
-This blande personnality 
+When designing techonology we have to think about the user and the personnality they would enjoy. For object such as Alexa the user population is so wide that its personnaility need to be politically correct whithout any stereotypes. In this [article](https://developer.amazon.com/en-US/alexa/branding/alexa-guidelines/communication-guidelines/brand-voice#:~:text=Alexa%20strives%20to%20be%20clever,and%20even%20sing%20a%20song.&text=Alexa%20is%20approachable%2C%20efficient%2C%20trustworthy%2C%20and%20natural.), Amazon address the personnality of the home assitant. It is quite interesting to read that even with a [feminine voice](https://www.youtube.com/watch?v=yKNZ_ixGKow) and name, Alexa is to be address as a gender neutral, non-human lover entity. In the developpement of Alexa, it's personnality was quite important. [article about alexa personnality](https://variety.com/2019/digital/news/alexa-personality-amazon-echo-1203236019/) some people like a bit of personnality other don't 
+
+unreal tiktok/ instagram person.
+
 
 As technology become more and more prevalant in our social sphere 
 
 Alexa personnality why we don't give personnality to object 
 Give more independance to object 
-
-[The Alexa Perosnnality](https://developer.amazon.com/en-US/alexa/branding/alexa-guidelines/communication-guidelines/brand-voice#:~:text=Alexa%20strives%20to%20be%20clever,and%20even%20sing%20a%20song.&text=Alexa%20is%20approachable%2C%20efficient%2C%20trustworthy%2C%20and%20natural.)
-
-When designing techonology we have to think about the user and the personnality they would enjoy. For object such as Alexa the user population is so wide that its personnaility need to be politically correct whithout any specific characterisituqe of a human group.
-
 why choose a feminine voice
+
+google home
 
 
