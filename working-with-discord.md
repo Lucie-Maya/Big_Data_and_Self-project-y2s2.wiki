@@ -4,4 +4,4 @@ After struggling for a few hours, I have managed to change all my categories int
 
 I found out that they were a lot of different feature of discord that were really interesting to code such as the presence tag that can be modified. 
 
-**25/05/2021** I have found a way to inform the user if there research have failed. 
+**25/05/2021** I have found a way to inform the user if there research have failed using the try and except python command. 
