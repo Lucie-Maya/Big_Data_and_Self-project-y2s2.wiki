@@ -1,24 +1,40 @@
 I remember when I was in primary school we had to learn about Rimbaud and his poem 'Voyelle' (vowel).
 
-Vowels
+**Vowels**
 
-A black, E white, I red, U green, O blue: vowels,
-I shall tell, one day, of your mysterious origins:
-A, black velvety jacket of brilliant flies
-which buzz around cruel smells,
+_ A black, E white, I red, U green, O blue: vowels,_
 
-Gulfs of shadow; E, whiteness of vapours and of tents,
-lances of proud glaciers, white kings, shivers of cow-parsley;
-I, purples, spat blood, smile of beautiful lips
-in anger or in the raptures of penitence;
+_I shall tell, one day, of your mysterious origins:_
 
-U, waves, divine shudderings of viridian seas,
-the peace of pastures dotted with animals, the peace of the furrows
-which alchemy prints on broad studious foreheads;
+_A, black velvety jacket of brilliant flies_
 
-O, sublime Trumpet full of strange piercing sounds,
-silences crossed by [Worlds and by Angels]:
-–O the Omega! the violet ray of [His] Eyes!
+_which buzz around cruel smells,_
+
+
+
+_Gulfs of shadow; E, whiteness of vapours and of tents,_
+
+_lances of proud glaciers, white kings, shivers of cow-parsley;_
+
+_I, purples, spat blood, smile of beautiful lips_
+
+_in anger or in the raptures of penitence;_
+
+
+
+_U, waves, divine shudderings of viridian seas,_
+
+_the peace of pastures dotted with animals, the peace of the furrows_
+
+_which alchemy prints on broad studious foreheads;_
+
+
+
+_O, sublime Trumpet full of strange piercing sounds,_
+
+_silences crossed by [Worlds and by Angels]:_
+
+_–O the Omega! the violet ray of [His] Eyes!_ 
 
 Rimbaud 
 
